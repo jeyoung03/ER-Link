@@ -102,7 +102,7 @@
 ![병원 메인](https://github.com/user-attachments/assets/2b5c656c-4762-4e0b-ad2b-3566faf9af44)
 
 ### 관리자 계정 허용 페이지
-![관리자 계정](https://github.com/user-attachments/assets/2b5c656c-4762-4e0b-ad2b-3566faf9af44](https://github.com/user-attachments/assets/8d662cc8-572a-46c6-960b-1f925cc56022)
+![관리자 계정](https://github.com/user-attachments/assets/8d662cc8-572a-46c6-960b-1f925cc56022)
 
 ### 관리자 관제 페이지
 ![관리자 계정](https://github.com/user-attachments/assets/a7ff4fb3-a1c5-458a-b696-b92cfe8eb03f)
