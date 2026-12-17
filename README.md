@@ -35,34 +35,8 @@
 
 ## 3. 시스템 아키텍처 & 실시간 통신 구조
 
-```mermaid
-flowchart TB
-    subgraph Client ["Presentation 계층"]
-        A1["구급대원 앱 (Flutter)"]
-        A2["병원 웹 (React)"]
-        A3["관리자 웹 (React)"]
-    end
+<img width="567" height="618" alt="image01" src="https://github.com/user-attachments/assets/9a179473-b9a9-4ce7-935b-1084171ace9e" />
 
-    subgraph Backend ["Application 계층 (FastAPI)"]
-        B1["API 엔드포인트 (Auth / Hospital / Amb / Admin)"]
-        B2["서비스 로직 (병원 추천 및 다익스트라 길찾기)"]
-        B3["중증도 예측 (AI 모델 추론 연동)"]
-        B4["수집 스케줄러 (5~10분 주기 백그라운드)"]
-    end
-
-    subgraph Data ["Data 계층 & External"]
-        C1[("MongoDB Atlas")]
-        C2[("Cloudflare R2")]
-        EXT["외부 API (교통 소통/돌발, 병원 정보)"]
-    end
-
-    Client -- "REST API 요청" --> B1
-    B1 -- "SSE 실시간 알림" --> Client
-    B1 --> B2 & B3
-    B2 & B3 & B4 --> C1
-    B1 --> C2
-    EXT -. "주기적 수집" .-> B4
-```
 
 * **실시간 통신 흐름**: 구급대원 이송 요청(API) → 서버 → 병원 화면 알림(SSE) → 병원 수락/거절(API) → 서버 → 구급대원 화면 알림(SSE)
 
