@@ -108,4 +108,4 @@
 ![관리자 계정](https://github.com/user-attachments/assets/a7ff4fb3-a1c5-458a-b696-b92cfe8eb03f)
 
 
-https://er-capstone-g.onrender.com/admin
+https://er-capstone-g.onrender.com
