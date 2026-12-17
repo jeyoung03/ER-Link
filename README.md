@@ -4,7 +4,7 @@
 
 | 역할 | 담당 분야 | 주요 업무 |
 | :--- | :--- | :--- |
-| **jeyoung03** | **웹 백엔드 API 서버 개발** | • FastAPI 기반 REST API 설계 및 구현 (Auth, Hospital, Amb, Admin)<br>• JWT(HS256) 인증·인가 및 Argon2id 비밀번호 암호화<br>• SSE(Server-Sent Events) 기반 실시간 이송 요청/수락 알림 구축<br>• MongoDB Atlas 연동 및 Cloudflare R2 이미지 저장 처리<br>• 외부 API(교통·병원 정보) 수집 스케줄러 및 CloudType 배포 |
+| **jeyoung03** | **웹 백엔드 API 서버 개발 및 프론트앤드** | • FastAPI 기반 REST API 설계 및 구현 (Auth, Hospital, Amb, Admin)<br>• JWT(HS256) 인증·인가 및 Argon2id 비밀번호 암호화<br>• SSE(Server-Sent Events) 기반 실시간 이송 요청/수락 알림 구축<br>• MongoDB Atlas 연동 및 Cloudflare R2 이미지 저장 처리<br>• 외부 API(교통·병원 정보) 수집 스케줄러 및 CloudType 배포 |
 | **팀원 A** | **AI 개발 (중증도 예측)** | • 환자 상처 사진 기반 중증도 예측 AI 모델 개발 및 학습<br>• 예측 모델 추론 로직 구현 및 백엔드 연동 지원 |
 | **팀원 B** | **웹 프론트엔드 (React)** | • 병원용·관리자용 웹 대시보드 UI/UX 개발 (React, Tailwind CSS)<br>• 실시간 수용 관제, 병상 현황, 계정 승인 및 지도 시각화 구현 |
 | **팀원 C** | **모바일 앱 (Flutter)** | • 구급대원용 모바일 애플리케이션 개발 (Flutter/Dart)<br>• 환자 등록, 이송 요청, 실시간 길찾기 및 위치 전송 기능 구현 |
@@ -40,6 +40,8 @@
 
 * **실시간 통신 흐름**: 구급대원 이송 요청(API) → 서버 → 병원 화면 알림(SSE) → 병원 수락/거절(API) → 서버 → 구급대원 화면 알림(SSE)
 
+### 병원 추천 흐름도
+![병원 흐름도](https://github.com/user-attachments/assets/083857bb-e385-4e35-a96e-a028e7b8ca94)
 ---
 
 ## 4. 담당 역할 및 구현한 API 명세
@@ -94,3 +96,13 @@
 ## 6. 프로젝트 한계점 및 향후 개선 방향
 * 실제 119 구급 시스템 및 병원 전산망 미연동으로 인한 실시간 병상·장비 데이터의 신뢰성 한계 → **실제 의료기관 API 연동 필요**
 * 외부 교통 데이터 의존도 존재 → **데이터 정합성 검증 및 AI 기반 병원 매칭 알고리즘 고도화**
+
+## 6. 실행화면
+### 병원 메인 페이지
+![병원 메인](https://github.com/user-attachments/assets/2b5c656c-4762-4e0b-ad2b-3566faf9af44)
+
+### 관리자 계정 허용 페이지
+![관리자 계정](https://github.com/user-attachments/assets/2b5c656c-4762-4e0b-ad2b-3566faf9af44](https://github.com/user-attachments/assets/8d662cc8-572a-46c6-960b-1f925cc56022)
+
+### 관리자 관제 페이지
+![관리자 계정](https://github.com/user-attachments/assets/a7ff4fb3-a1c5-458a-b696-b92cfe8eb03f)
